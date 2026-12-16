@@ -2,12 +2,10 @@ SMAVO-ESP32: Sistema de monitoreo de vibración de motor para reducir el ruido s
 Índice
 0. Home
 1. Contexto
-2. Diseño de la solución
-[3. Diseño e implementación del caso](https://github.com/yis-vi/sistema_monitoreo_acustico-vibracional/tree/main/03_prototipo-final)
-4. Diseño e implementación electrónica
-5. Diseño e implementación del software
-[6. Evidencias (bitácora)](https://sites.google.com/unal.edu.co/bitcora-prototipo/inicio)
-7. Conclusiones y recomendaciones
+2. Diseño de la solución e implementación electrónica (https://github.com/yis-vi/sistema_monitoreo_acustico-vibracional/tree/main/03_prototipo-final)
+3. Diseño e implementación del software
+4. Evidencias (bitácora)](https://sites.google.com/unal.edu.co/bitcora-prototipo/inicio)
+5. Conclusiones y recomendaciones
 Integrantes
 Samuel Gabriel Medina Arciniegas
 Mateo Ruiz Palencia
